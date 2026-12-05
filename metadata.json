@@ -1,0 +1,6 @@
+{
+  "name": "Indian History Archives",
+  "description": "Discover. Document. Preserve. A scholarly digital encyclopedia and historical research archive documenting the complete history of the Indian subcontinent.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
